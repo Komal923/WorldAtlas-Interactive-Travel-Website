@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find Us",
+    "details": "mumbai,maharashtra,india"
+  },
+  {
+    "icon": "MdAddIcCall",
+    "title": "Call Us",
+    "details": "879437897"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail Us",
+    "details": "contact@kodyfier.com"
+  }
+]

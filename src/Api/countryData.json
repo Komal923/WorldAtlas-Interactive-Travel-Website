@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125800000,
+    "interestingFact": "Japan is home to the world's busiest train station: Shinjuku.",
+    "currency": "Japanese Yen",
+    "language": "Japanese"
+  },
+  {
+    "id": 2,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": 214300000,
+    "interestingFact": "Brazil has won the FIFA World Cup five times – more than any other country.",
+    "currency": "Brazilian Real",
+    "language": "Portuguese"
+  },
+  {
+    "id": 3,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 38930000,
+    "interestingFact": "Canada has more lakes than the rest of the world combined.",
+    "currency": "Canadian Dollar",
+    "language": "English and French"
+  },
+  {
+    "id": 4,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 111000000,
+    "interestingFact": "Egypt is home to the only remaining ancient wonder: the Great Pyramid of Giza.",
+    "currency": "Egyptian Pound",
+    "language": "Arabic"
+  },
+  {
+    "id": 5,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 83200000,
+    "interestingFact": "Germany is known for its engineering and is home to the Autobahn – a highway with no speed limit.",
+    "currency": "Euro",
+    "language": "German"
+  },
+  {
+    "id": 6,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1417000000,
+    "interestingFact": "India is the world's largest democracy.",
+    "currency": "Indian Rupee",
+    "language": "Hindi and English"
+  },
+  {
+    "id": 7,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26600000,
+    "interestingFact": "Australia is the only country that is also a continent.",
+    "currency": "Australian Dollar",
+    "language": "English"
+  },
+  {
+    "id": 8,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 68000000,
+    "interestingFact": "France is the most visited country in the world.",
+    "currency": "Euro",
+    "language": "French"
+  },
+  {
+    "id": 9,
+    "countryName": "Nigeria",
+    "capital": "Abuja",
+    "population": 223800000,
+    "interestingFact": "Nigeria is the most populous country in Africa.",
+    "currency": "Naira",
+    "language": "English"
+  },
+  {
+    "id": 10,
+    "countryName": "Mexico",
+    "capital": "Mexico City",
+    "population": 129200000,
+    "interestingFact": "Mexico introduced chocolate to the world.",
+    "currency": "Mexican Peso",
+    "language": "Spanish"
+  }
+]
